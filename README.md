@@ -18,21 +18,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                216 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 % 
-🌆 Daytime                798 commits         ████████░░░░░░░░░░░░░░░░░   33.89 % 
-🌃 Evening                875 commits         █████████░░░░░░░░░░░░░░░░   37.15 % 
-🌙 Night                  466 commits         █████░░░░░░░░░░░░░░░░░░░░   19.79 % 
+🌞 Morning                216 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
+🌆 Daytime                799 commits         ████████░░░░░░░░░░░░░░░░░   33.88 % 
+🌃 Evening                877 commits         █████████░░░░░░░░░░░░░░░░   37.19 % 
+🌙 Night                  466 commits         █████░░░░░░░░░░░░░░░░░░░░   19.76 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   367 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
-Tuesday                  373 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
-Wednesday                300 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
-Thursday                 234 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.94 % 
-Friday                   561 commits         ██████░░░░░░░░░░░░░░░░░░░   23.82 % 
-Saturday                 357 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
-Sunday                   163 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.92 % 
+Monday                   367 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
+Tuesday                  373 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
+Wednesday                300 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.72 % 
+Thursday                 234 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.92 % 
+Friday                   563 commits         ██████░░░░░░░░░░░░░░░░░░░   23.88 % 
+Saturday                 358 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.18 % 
+Sunday                   163 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
 ```
 
 
@@ -42,42 +42,43 @@ Sunday                   163 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Python                   4 hrs 8 mins        █████████████░░░░░░░░░░░░   50.23 % 
-Markdown                 2 hrs 49 mins       █████████░░░░░░░░░░░░░░░░   34.37 % 
-Text                     43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
-Other                    32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
+Python                   4 hrs 6 mins        █████████████░░░░░░░░░░░░   51.57 % 
+Markdown                 2 hrs 27 mins       ████████░░░░░░░░░░░░░░░░░   30.74 % 
+Text                     43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
+Other                    32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
+C++                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
 
 🔥 Editors: 
-Claude Code              8 hrs 3 mins        ████████████████████████░   97.86 % 
-Codex Vscode             10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
-VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Claude Code              7 hrs 39 mins       ████████████████████████░   95.99 % 
+Codex Vscode             10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
+VS Code                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
 
 💻 Operating System: 
-Windows                  8 hrs 13 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 58 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 13 mins (100.0%)
+⏱ AI Coding Time: 7 hrs 50 mins (98.19%)
 
-✍️ 5,066 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 4,646 lines written by AI, 6 lines written by hand (99.87% AI-written)
 
-🔤 3,488,642 Input Tokens, 868,941 Output Tokens
+🔤 3,219,803 Input Tokens, 808,334 Output Tokens
 
-💵 $65.40 Estimated AI Cost This Week
+💵 $61.53 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 65 AI Prompts
+🧠 7 AI Sessions, 63 AI Prompts
 
-Opus                     5,066 lines         █████████████████████████   100.00 % 
+Opus                     4,646 lines         █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,523 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🤖 AI-Driven — 99.87% of written lines came from AI
+📄 Detailed Prompter — average 1,371 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 0.15% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -85,7 +86,7 @@ Haiku                    0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/40436michael/40436michael/main/assets/bar_graph.png)
 
 
- Last Updated on 04/12/2026 12:10:30 UTC
+ Last Updated on 05/12/2026 05:20:49 UTC
 <!--END_SECTION:waka-->
 
 
