@@ -38,7 +38,8 @@ jobs:
           SHOW_UPDATED_DATE: "True"
           SHOW_TOTAL_CODE_TIME: "True"
           
-          SHOW_AI_INSIGHTS: "False"
+          SHOW_AI_CODE_TIME: "False"
+          SHOW_AI_CODING: "False"
           
           COMMIT_MESSAGE: "Updated waka stats"
         
