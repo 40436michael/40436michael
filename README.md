@@ -11,25 +11,25 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-386%20hrs%2011%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-392%20hrs%2027%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                44 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
-🌆 Daytime                770 commits         █████████░░░░░░░░░░░░░░░░   35.71 % 
-🌃 Evening                877 commits         ██████████░░░░░░░░░░░░░░░   40.68 % 
-🌙 Night                  465 commits         █████░░░░░░░░░░░░░░░░░░░░   21.57 % 
+🌆 Daytime                771 commits         █████████░░░░░░░░░░░░░░░░   35.74 % 
+🌃 Evening                877 commits         ██████████░░░░░░░░░░░░░░░   40.66 % 
+🌙 Night                  465 commits         █████░░░░░░░░░░░░░░░░░░░░   21.56 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   337 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.63 % 
-Tuesday                  344 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
-Wednesday                272 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
-Thursday                 205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
-Friday                   533 commits         ██████░░░░░░░░░░░░░░░░░░░   24.72 % 
-Saturday                 330 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
+Monday                   337 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+Tuesday                  344 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.95 % 
+Wednesday                272 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
+Thursday                 205 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.50 % 
+Friday                   534 commits         ██████░░░░░░░░░░░░░░░░░░░   24.76 % 
+Saturday                 330 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
 Sunday                   135 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
 ```
 
@@ -40,20 +40,20 @@ Sunday                   135 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Java                     13 hrs 20 mins      ████████████████░░░░░░░░░   62.69 % 
-Markdown                 4 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   19.92 % 
-Other                    1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
-Python                   44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
-JavaScript               33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+Java                     13 hrs 35 mins      ████████████████░░░░░░░░░   62.18 % 
+Markdown                 3 hrs 47 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.35 % 
+Scala                    1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
+Other                    1 hr 16 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
+JSON                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.69 % 
 
 🔥 Editors: 
-Claude Code              14 hrs 30 mins      █████████████████░░░░░░░░   68.18 % 
-IntelliJ IDEA            6 hrs 18 mins       ███████░░░░░░░░░░░░░░░░░░   29.65 % 
-VS Code                  27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+Claude Code              13 hrs 51 mins      ████████████████░░░░░░░░░   63.46 % 
+IntelliJ IDEA            7 hrs 31 mins       █████████░░░░░░░░░░░░░░░░   34.43 % 
+VS Code                  27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 💻 Operating System: 
-Linux                    18 hrs 35 mins      ██████████████████████░░░   87.41 % 
-Windows                  2 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.59 % 
+Linux                    20 hrs 27 mins      ███████████████████████░░   93.66 % 
+Windows                  1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
 ```
 
 **Timeline**
@@ -61,7 +61,7 @@ Windows                  2 hrs 40 mins       ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/addmulchueh/addmulchueh/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 12:11:11 UTC
+ Last Updated on 11/12/2026 12:55:44 UTC
 <!--END_SECTION:waka-->
 
 
